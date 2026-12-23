@@ -1,5 +1,4 @@
-// Copyright 2025 Broken Rock Studios LLC. All Rights Reserved.
-// See the LICENSE file for details.
+// Copyright (c) 2025 Broken Rock Studios LLC. Licensed under the MIT License, see LICENSE.
 
 #include "RockGameplayEventActors/RockGameplayNode_Delay.h"
 
@@ -24,7 +23,10 @@ ARockGameplayNode_Delay::ARockGameplayNode_Delay(const FObjectInitializer& Objec
 		}
 	};
 	static FConstructorStatics ConstructorStatics;
-	EditorOnly_Sprite->Sprite = ConstructorStatics.SpriteTextureObject.Get();
+	if (EditorOnly_Sprite) // null in a commandlet (cook) and on a dedicated server
+	{
+		EditorOnly_Sprite->Sprite = ConstructorStatics.SpriteTextureObject.Get();
+	}
 #endif
 }
 

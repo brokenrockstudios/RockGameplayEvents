@@ -1,5 +1,4 @@
-// Copyright 2025 Broken Rock Studios LLC. All Rights Reserved.
-// See the LICENSE file for details.
+// Copyright (c) 2025 Broken Rock Studios LLC. Licensed under the MIT License, see LICENSE.
 
 #include "DetailCustomization/RockDelegateConnectionsCustomization.h"
 
@@ -399,3 +398,5 @@ void FRockDelegateConnectionsCustomization::CacheData()
 		AvailableDelegates.Add(MakeShareable(new FRockDelegateInfo(Delegate)));
 	}
 }
+
+#undef LOCTEXT_NAMESPACE

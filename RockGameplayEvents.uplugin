@@ -10,7 +10,6 @@
   "DocsURL": "https://brokenrockstudios.com/products/plugins/rockgameplayevents",
   "MarketplaceURL": "com.epicgames.launcher://ue/Fab/product/4559f6f0-edf0-433e-9551-12f182b7947d",
   "SupportURL": "https://github.com/brokenrockstudios/RockGameplayEvents/issues",
-  "EngineVersion": "5.5.0",
   "CanContainContent": true,
   "Installed": false,
   "Modules": [
@@ -25,6 +24,14 @@
     {
       "Name": "RockGameplayEventsEditor",
       "Type": "Editor",
+      "LoadingPhase": "Default",
+      "PlatformAllowList": [
+        "Win64"
+      ]
+    },
+    {
+      "Name": "RockGameplayEventsTests",
+      "Type": "UncookedOnly",
       "LoadingPhase": "Default",
       "PlatformAllowList": [
         "Win64"

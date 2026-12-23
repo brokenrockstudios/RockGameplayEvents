@@ -51,7 +51,6 @@ There are other great event systems out there that either solve similiar but dif
 
 ## Lyra's GameplayMessageSubsystem
 This works well for a global system that you setup using Channels ahead of time. Good for highscores, and larger sweeping changes
-Our modified version of it https://github.com/brokenrockstudios/GameplayMessageRouter
 
 ## Todo: Add more examples here
 

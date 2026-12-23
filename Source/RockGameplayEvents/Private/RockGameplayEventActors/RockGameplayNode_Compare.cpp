@@ -1,5 +1,4 @@
-// Copyright 2025 Broken Rock Studios LLC. All Rights Reserved.
-// See the LICENSE file for details.
+// Copyright (c) 2025 Broken Rock Studios LLC. Licensed under the MIT License, see LICENSE.
 
 #include "RockGameplayEventActors/RockGameplayNode_Compare.h"
 #include "Engine/Texture2D.h"
@@ -20,7 +19,10 @@ ARockGameplayNode_Compare::ARockGameplayNode_Compare(const FObjectInitializer& O
 		}
 	};
 	static FConstructorStatics ConstructorStatics;
-	EditorOnly_Sprite->Sprite = ConstructorStatics.SpriteTextureObject.Get();
+	if (EditorOnly_Sprite) // null in a commandlet (cook) and on a dedicated server
+	{
+		EditorOnly_Sprite->Sprite = ConstructorStatics.SpriteTextureObject.Get();
+	}
 #endif
 }
 
